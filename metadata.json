@@ -1,0 +1,6 @@
+{
+  "name": "Rent H&U",
+  "description": "Find your new home with Rent H&U. Browse premium listings, villas, and modern vacation homes worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
